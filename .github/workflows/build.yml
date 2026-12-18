@@ -24,3 +24,6 @@ jobs:
         with:
           name: arrow-maze-apk
           path: proj/arrow-maze-android/app/build/outputs/apk/debug/*.apk
+          
+      - name: Set package name
+        run: sed -i 's/applicationId = "com.yourname.arrowmaze"/applicationId = "com.mugheesbaba.arrowmaze"/' proj/arrow-maze-android/app/build.gradle.kts
