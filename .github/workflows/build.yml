@@ -8,6 +8,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip project
         run: unzip -q arrow-maze-android.zip -d proj
+      - name: Use latest game.html
+        run: cp game.html proj/arrow-maze-android/app/src/main/assets/game.html
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
